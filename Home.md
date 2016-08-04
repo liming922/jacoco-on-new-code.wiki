@@ -25,7 +25,7 @@ So I try to get the coverage info from the HTML report.  Then speed to parse XML
 
 ## P.S.
 
-1. It is not tested fully,  so far, it works for me.
+1. It is not tested fully,  if you get any bugs, pls ping me.
 
 ## Thanks
 
