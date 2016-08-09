@@ -2,10 +2,10 @@
 
 ## What is this?
 It can help you to get the code coverage on new code from jacoco html report.
-
 Two pre-conditions:
 
-1. Jacoco HTML report for your whole project.  P.S. it is html report, neither the .exec file nor the .xml file.
+1. Jacoco HTML report for your whole project.  
+   P.S. it is html report, neither the .exec file nor the .xml file.
 2. the diff.txt, it would point out what's your code changes.  Generally, it can be got by "git diff".
 
 Then it can tell you the total line coverage on new code, Exactly, the added and updated code,
@@ -20,8 +20,7 @@ So I try to get the coverage info from the HTML report.  Then speed to parse XML
 
 ## Usage example:
 1. under your local git workspace, get the diff info by
-
-`git diff origin/targetbranch >  gitdiff.txt`
+   `git diff origin/targetbranch >  gitdiff.txt`
 
 2. run your test cases with jacoco enabled, and make sure it generates the HTML report
 3. run this python script
