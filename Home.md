@@ -2,7 +2,9 @@
 
 ## What is this?
 It can help you to get the code coverage on new code from jacoco html report.
+
 Two pre-conditions:
+
 1. Jacoco HTML report for your whole project.  P.S. it is html report, neither the .exec file nor the .xml file.
 2. the diff.txt, it would point out what's your code changes.  Generally, it can be got by "git diff".
 
