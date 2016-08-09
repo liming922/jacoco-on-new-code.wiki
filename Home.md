@@ -18,9 +18,11 @@ So I try to get the coverage info from the HTML report.  Then speed to parse XML
 
 ## Usage example:
 1. under your local git workspace, get the diff info by
+
 ###   cmd->   `git diff origin/targetbranch >  gitdiff.txt`
 2. run your test cases with jacoco enabled, and make sure it generates the HTML report
 3. run this python script
+
 ###   cmd->   `python jacoco-on-new-code.py <gitdiff.txt path> <jacoco HTML report path>`
 
 ## P.S.
